@@ -1,7 +1,6 @@
 package lab03;
 
 // Лабораторна робота №3, варіант 17 (завдання 2, 10, 13).
-// лише один public-клас, тому public тільки Lab03.
 public class Lab03 {
     public static void main(String[] args) {
         System.out.println("=== Завдання 2 ===");
@@ -19,8 +18,8 @@ public class Lab03 {
 // sum(i=1..k) ln(-t*i) * cos(sqrt(s * 1/i^2)), де 2 < k <= 25
 class Task2 {
 
-    // Точка входу: викликає розрахунок з різними значеннями,
-    // як допустимими, так і недопустимими.
+    // Точка входу: викликає розрахунок з різними значеннями !
+    // як допустимими, так і недопустимими ! 
     public static void main(String[] args) {
         printResults(-1, 1, 3);
         printResults(-0.5, 2, 10);
@@ -89,7 +88,6 @@ class Task10 {
     }
 
     // Обчислює значення функції x(t, n).
-    // Якщо n < 1 або t не число, кидає IllegalArgumentException!!!
     public static double x(double t, int n) {
         if (n < 1) {
             throw new IllegalArgumentException("param n = " + n);
